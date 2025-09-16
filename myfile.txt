@@ -2,3 +2,15 @@ This is just for git testing!
 
 Test change version 1
 Change after uploading to github
+
+-Edit Any File
+To edit a file (like README.md), click the file name in your repository, then click the Edit button (pencil icon):
+You can now make changes to the file in the editor. You can edit any file.
+Write a Commit Message
+After editing, scroll down to the Commit changes section.
+Add a short, clear description of what you changed in the Commit message box.
+This helps others understand your update. Learn more about commits
+
+--Preview Changes
+Before saving, you can click Preview changes to see what will change in the file.
+This helps you check your edits before committing.
